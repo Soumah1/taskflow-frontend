@@ -2,7 +2,9 @@
 
 **React · TypeScript · Framer Motion · dnd-kit**
 
-Comment passer d’une liste de tâches à un espace où une équipe peut organiser son travail et suivre les changements ? Ce dépôt présente les composants de l’interface de TaskFlow.
+Quand les tâches se répartissent entre courriels et documents, l’équipe perd le fil du sprint. TaskFlow rassemble les tâches dans un tableau Kanban et permet de suivre leur évolution. Ce dépôt présente le travail sur l’interface.
+
+[Étude de cas et rôle dans l’équipe](https://soumah-portofolio.base44.app/projets/taskflow) · [Profil GitHub](https://github.com/Soumah1)
 
 ## Parcours de lecture
 
