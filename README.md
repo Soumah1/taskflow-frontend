@@ -1,5 +1,7 @@
 # TaskFlow · Gestion de tâches en équipe
 
+[English](#english) · [GitHub](https://github.com/Soumah1)
+
 **React · TypeScript · Framer Motion · dnd-kit**
 
 Quand les tâches se répartissent entre courriels et documents, l’équipe perd le fil du sprint. TaskFlow rassemble les tâches dans un tableau Kanban et permet de suivre leur évolution. Ce dépôt présente le travail sur l’interface.
@@ -22,3 +24,9 @@ J’ai travaillé principalement sur le frontend et assuré le rôle de Scrum Ma
 ## Périmètre du dépôt
 
 Le point d’entrée pour la revue de code est le [dossier des composants](TASKFLOW/frontend/src/components). Les écrans dépendent notamment d’un client API et du magasin d’état de l’éditeur. Le manifeste frontend de cette version est vide. Le dépôt seul ne permet donc pas de reproduire une installation complète.
+
+## English
+
+**TaskFlow · React and TypeScript**
+
+I worked on the frontend and served as Scrum Master in sprint three. Start with the [Kanban column](TASKFLOW/frontend/src/components/KanbanColumn.tsx), [task editor](TASKFLOW/frontend/src/components/TaskItem.tsx) and [block editor](TASKFLOW/frontend/src/components/Editor/EditorPage.tsx). This snapshot is intended for code review. Its empty frontend package manifest prevents a reproducible standalone installation.
