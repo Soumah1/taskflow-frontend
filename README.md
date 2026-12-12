@@ -1,0 +1,22 @@
+# TaskFlow · Gestion de tâches en équipe
+
+**React · TypeScript · Framer Motion · dnd-kit**
+
+Comment passer d’une liste de tâches à un espace où une équipe peut organiser son travail et suivre les changements ? Ce dépôt présente les composants de l’interface de TaskFlow.
+
+## Parcours de lecture
+
+| Interaction | Fichier à ouvrir | Point technique |
+| --- | --- | --- |
+| Répartir les tâches par statut | [KanbanColumn.tsx](TASKFLOW/frontend/src/components/KanbanColumn.tsx) | Composition avec `ReactNode` et animation des colonnes |
+| Modifier une tâche | [TaskItem.tsx](TASKFLOW/frontend/src/components/TaskItem.tsx) | Gestion de l’état local et des interactions |
+| Réorganiser des blocs de contenu | [EditorPage.tsx](TASKFLOW/frontend/src/components/Editor/EditorPage.tsx) | Glisser-déposer et état partagé |
+| Consulter les actions administratives | [AdminLogsTab.tsx](TASKFLOW/frontend/src/components/AdminLogsTab.tsx) | Chargement du journal depuis une API |
+
+## Ma contribution
+
+J’ai travaillé principalement sur le frontend et assuré le rôle de Scrum Master au troisième sprint.
+
+## Périmètre du dépôt
+
+Le point d’entrée pour la revue de code est le [dossier des composants](TASKFLOW/frontend/src/components). Les écrans dépendent notamment d’un client API et du magasin d’état de l’éditeur. Le manifeste frontend de cette version est vide. Le dépôt seul ne permet donc pas de reproduire une installation complète.
